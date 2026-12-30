@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "type": "payment-gateway",
+  "id": "intasend",
+  "name": "IntaSend Payment Gateway",
+  "description": "Accept IntaSend hosted checkout payments in FOSSBilling, including supported mobile money and card payment methods.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Davis Vawiz",
+    "url": "https://davisvawiz.space"
+  },
+  "homepage_url": "https://davisvawiz.space",
+  "license": "MIT",
+  "requires": {
+    "fossbilling": ">=0.8.9",
+    "php": ">=8.1"
+  }
+}
